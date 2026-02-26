@@ -1,0 +1,14 @@
+node_modules
+dist
+.DS_Store
+*.log
+.eslintcache
+.parcel-cache
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+vite.config.ts.timestamp*
+.env
+.env.local
+.env.*.local
+coverage

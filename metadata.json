@@ -1,0 +1,5 @@
+{
+  "name": "LiarBot: The Fact-Check Challenge",
+  "description": "An AI tutor that always provides subtly incorrect answers to teach students the importance of fact-checking.",
+  "requestFramePermissions": []
+}
